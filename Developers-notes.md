@@ -1,5 +1,11 @@
 Client generation steps (assumes ../dsb) is cloned https://github.com/energywebfoundation/dsb repository
 
+Install generator
+
+```
+npm install @openapitools/openapi-generator-cli -g
+```
+
 1. Generate client
 ```
 openapi-generator-cli generate -i ../dsb/specs/schema.yaml -o ./ -g python --package-name dsb_client --additional-properties=packageVersion=<VERSION> --git-repo-id "dsb-client-python" --git-user-id "energywebfoundation"
